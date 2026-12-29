@@ -57,6 +57,11 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: gradle --no-daemon :app:assembleRelease
 
+      - name: Generate temporary debug signing key
+        if: steps.signing.outputs.configured != 'true'
+        run: |
+          keytool -genkeypair -noprompt -keystore debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname 'CN=Android Debug,O=Android,C=US'
+
       - name: Build debug APK for testing
         if: steps.signing.outputs.configured != 'true'
         run: gradle --no-daemon :app:assembleDebug
