@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Studio AR Master</string>
+    <string name="app_name_fa">ای‌آی استودیو | ای‌آر مستر</string>
+    <string name="app_slogan_en">Just Imagine, AI Studio Creates!</string>
+    <string name="app_slogan_fa">فقط تصور کن، AI Studio خلقش می‌کنه!</string>
+    <string name="app_tagline_en">Imagine • Create • Inspire</string>
+    <string name="app_tagline_fa">دنیای خلاقیت، بدون محدودیت!</string>
+</resources>

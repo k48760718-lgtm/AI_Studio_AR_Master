@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio AR Master",
+  "description": "An all-in-one AI creative studio for generating real music, images, videos, and chatting with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
